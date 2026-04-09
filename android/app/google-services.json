@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "308784003975",
+    "project_id": "dm-app-62063",
+    "storage_bucket": "dm-app-62063.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:308784003975:android:08d471061e5b336dadf122",
+        "android_client_info": {
+          "package_name": "com.crafzio.learn_dm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPK-ytbcWr0LBP12KwZFMESy5LXDvBp9E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
